@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/Users/w/DonFlamingo/.venv/bin/python3 -c \"import cv2; print\\(''OpenCV version:'', cv2.__version__\\)\")",
+      "Bash(.venv/bin/python3 -c \":*)",
+      "Bash(.venv/bin/python3 -c ':*)",
+      "Bash(open /tmp/df_all_templates.png)",
+      "Bash(rm -f '/Users/w/DonFlamingo/donflamingo/capture/templates/*.png')",
+      "Bash(cp /Applications/PokerStars.app/Contents/Resources/Gx/table-view/cards/default/0780/images/__TRACKED_VAR__.png /Users/w/DonFlamingo/donflamingo/capture/templates/__TRACKED_VAR__.png)",
+      "Bash(git init:*)"
+    ],
+    "additionalDirectories": [
+      "/Users/w/DonFlamingo/donflamingo/capture",
+      "/Users/w/DonFlamingo/donflamingo/capture/templates"
+    ]
+  }
+}

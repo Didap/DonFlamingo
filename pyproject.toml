@@ -1,0 +1,22 @@
+[project]
+name = "donflamingo"
+version = "0.1.0"
+description = "Real-time poker analysis tool for PokerStars Italy"
+requires-python = ">=3.9"
+dependencies = [
+    "textual>=0.40",
+    "rich>=13.0",
+    "treys>=0.1.8",
+    "eval7>=0.1.9",
+    "ocrmac>=0.3",
+    "mss>=9.0",
+    "Pillow>=10.0",
+    "opencv-python>=4.8",
+    "pyobjc-framework-Quartz>=10.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+donflamingo = "donflamingo.app:main"
